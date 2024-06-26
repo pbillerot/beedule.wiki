@@ -1,6 +1,6 @@
 ## application.yaml
 
-```
+```yaml
 # application CHINOOK
 app-id: chinook
 title: "Chinook, Magasin de multimédias"
